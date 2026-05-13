@@ -1,0 +1,7 @@
+[
+  { "id": 1, "veicolo": "EV-003", "tipo": "Sostituzione batteria",   "priorita": "alta",  "data": "2026-05-15", "tecnico": "Marco Bianchi", "stato": "in attesa",   "note": "Batteria sotto soglia critica." },
+  { "id": 2, "veicolo": "EV-008", "tipo": "Revisione freni",         "priorita": "media", "data": "2026-05-18", "tecnico": "Laura Verdi",   "stato": "in attesa",   "note": "Usura rilevata al tagliando." },
+  { "id": 3, "veicolo": "EV-002", "tipo": "Controllo generale",      "priorita": "bassa", "data": "2026-05-20", "tecnico": "Marco Bianchi", "stato": "programmato", "note": "" },
+  { "id": 4, "veicolo": "EV-006", "tipo": "Aggiornamento software",  "priorita": "bassa", "data": "2026-05-22", "tecnico": "Sara Neri",     "stato": "programmato", "note": "Firmware v2.1.4." },
+  { "id": 5, "veicolo": "EV-001", "tipo": "Pulizia e sanificazione", "priorita": "bassa", "data": "2026-05-12", "tecnico": "Laura Verdi",   "stato": "completato",  "note": "" }
+]

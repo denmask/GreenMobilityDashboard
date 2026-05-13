@@ -1,0 +1,10 @@
+[
+  { "id": 1, "nome": "Piazza Duomo",      "bici_disponibili": 8,  "slot_totali": 12, "stato": "attiva" },
+  { "id": 2, "nome": "Stazione Centrale", "bici_disponibili": 2,  "slot_totali": 15, "stato": "attiva" },
+  { "id": 3, "nome": "Parco Sempione",    "bici_disponibili": 11, "slot_totali": 12, "stato": "attiva" },
+  { "id": 4, "nome": "Navigli",           "bici_disponibili": 0,  "slot_totali": 10, "stato": "manutenzione" },
+  { "id": 5, "nome": "Porta Romana",      "bici_disponibili": 5,  "slot_totali": 8,  "stato": "attiva" },
+  { "id": 6, "nome": "Città Studi",       "bici_disponibili": 3,  "slot_totali": 10, "stato": "attiva" },
+  { "id": 7, "nome": "Porta Garibaldi",   "bici_disponibili": 7,  "slot_totali": 10, "stato": "attiva" },
+  { "id": 8, "nome": "San Babila",        "bici_disponibili": 4,  "slot_totali": 8,  "stato": "attiva" }
+]

@@ -1,0 +1,14 @@
+[
+  { "mese": "Gen", "viaggi": 420,  "co2_risparmiata": 210, "km_percorsi": 3100 },
+  { "mese": "Feb", "viaggi": 380,  "co2_risparmiata": 190, "km_percorsi": 2850 },
+  { "mese": "Mar", "viaggi": 610,  "co2_risparmiata": 305, "km_percorsi": 4500 },
+  { "mese": "Apr", "viaggi": 740,  "co2_risparmiata": 370, "km_percorsi": 5500 },
+  { "mese": "Mag", "viaggi": 890,  "co2_risparmiata": 445, "km_percorsi": 6600 },
+  { "mese": "Giu", "viaggi": 1020, "co2_risparmiata": 510, "km_percorsi": 7500 },
+  { "mese": "Lug", "viaggi": 1100, "co2_risparmiata": 550, "km_percorsi": 8100 },
+  { "mese": "Ago", "viaggi": 950,  "co2_risparmiata": 475, "km_percorsi": 7000 },
+  { "mese": "Set", "viaggi": 870,  "co2_risparmiata": 435, "km_percorsi": 6400 },
+  { "mese": "Ott", "viaggi": 720,  "co2_risparmiata": 360, "km_percorsi": 5300 },
+  { "mese": "Nov", "viaggi": 530,  "co2_risparmiata": 265, "km_percorsi": 3900 },
+  { "mese": "Dic", "viaggi": 410,  "co2_risparmiata": 205, "km_percorsi": 3000 }
+]
